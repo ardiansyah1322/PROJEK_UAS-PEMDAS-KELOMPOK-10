@@ -1,0 +1,37 @@
+﻿id_makanan,nama_makanan,porsi,,,,kalori_kkal,images
+1,Nasi Putih,1 piring (200 g),,,,260,nasi_putih.jpeg
+2,Nasi Goreng,1 piring (200 g),,,,350,nasi_goreng.jpeg
+3,Mie Goreng,1 piring (200 g),,,,400,mie_goreng.jpeg
+4,Mie Kuah,1 mangkuk,,,,300,mie_kuah.jpeg
+5,Bubur Ayam,1 mangkuk,,,,350,bubur_ayam.jpeg
+6,Roti Tawar,2 lembar,,,,150,roti_tawar.jpeg
+7,Ayam Goreng,1 potong (paha),,,,250,ayam_goreng.jpeg
+8,ayam krispy,1 potong,,,,250,ayam_krispy.jpeg
+9,Telur Goreng,1 butir,,,,100,telur_goreng.jpeg
+10,Telur Rebus,1 butir,,,,75,telur_rebus.jpeg
+11,Tahu Goreng,1 potong sedang,,,,80,tahu_goreng.jpeg
+12,Tempe Goreng,1 potong,,,,80,tempe_goreng.jpeg
+13,Ikan Goreng,1 potong sedang,,,,170,ikan_goreng.jpeg
+14,Rendang,1 potong (50 g),,,,195,rendang.jpeg
+15,Sate Ayam,10 tusuk + bumbu kacang,,,,330,sate_ayam.jpeg
+16,Sayur Sop,1 mangkuk,,,,60,sayur_sop.jpeg
+17,Sayur Bayam,1 mangkuk,,,,50,sayur_bayam.jpeg
+18,Sayur Asem,1 mangkuk,,,,70,sayur_asem.jpeg
+19,Tumis Kangkung,1 porsi,,,,90,tumis_kangkung.jpeg
+20,Capcay,1 porsi,,,,150,capcay.jpeg
+21,Pisang,1 buah sedang,,,,100,pisang.jpeg
+22,Apel,1 buah sedang,,,,90,apel.jpeg
+23,Jeruk,1 buah,,,,60,jeruk.jpeg
+24,Pepaya,1 potong (100 g),,,,45,pepaya.jpeg
+25,Semangka,1 potong (150 g),,,,45,semangka.jpeg
+26,Mangga,1 buah sedang,,,,130,mangga.jpeg
+27,dadar jagung,1 buah,,,,110,dadar_jagung.jpeg
+28,Pisang Goreng,1 buah,,,,140,pisang_goreng.jpeg
+29,Martabak Manis,1 potong,,,,250,martabak_manis.jpeg
+30,Donat,1 buah,,,,230,donat.jpeg
+31,Risol,1 buah,,,,170,risol.jpeg
+32,Air Putih,1 gelas,,,,0,air putih.png
+33,Es Teh Manis,1 gelas (250 ml),,,,100,es_teh_manis.jpeg
+34,kopi,"1 cangkir, tanpa gula",,,,5,kopi.jpeg
+35,Susu,"1 gelas (250 ml, full cream)",,,,150,susu.jpeg
+36,es Jeruk,"1 gelas, tanpa gula",,,,110,es_jeruk.jpeg
